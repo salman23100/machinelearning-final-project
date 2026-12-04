@@ -1,0 +1,5 @@
+Model,Honest test AUC,(a) Train-set AUC,(b) SMOTE-before-split AUC
+SVM,0.7813,0.9999,0.9219
+GradientBoosting,0.7708,1.0,0.9114
+XGBoost,0.7756,0.9995,0.9233
+LightGBM,0.7738,0.9972,0.8918

@@ -1,0 +1,7 @@
+Permutation,SMOTE,Paper accuracy,Paper AUC,Our accuracy,Our AUC
+P1 default,without,0.7133–0.7367,0.7370–0.7719,0.7400–0.7767,0.7648–0.8022
+P1 default,with,0.7000–0.7267,0.7357–0.7685,0.7400–0.7700,0.7480–0.7926
+P2 tuned,without,not stated,0.8567–0.9867,0.7367–0.7667,0.7708–0.7813
+P2 tuned,with,not stated,0.7033–0.9933,0.7300–0.7467,0.7544–0.7765
+P3 reduced,without,not stated,0.9179–0.9993,0.7567–0.7767,0.7578–0.8034
+P3 reduced,with,not stated,0.9138–0.9999,0.7133–0.7500,0.7478–0.7750
